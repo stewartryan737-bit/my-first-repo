@@ -1,1 +1,2 @@
-random text
+random texts
+feature 1
